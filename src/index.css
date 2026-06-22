@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-bengali: "Hind Siliguri", "Inter", sans-serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 110px; /* Offset for the sticky announcement/header bar */
+}
+
+body {
+  font-family: var(--font-bengali);
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Custom Scrollbar Styles for Smooth Vision Pairings */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fdfcfb;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #0f172a; /* Slate 900 */
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1; /* Slate 300 */
+  border-radius: 9999px;
+  border: 3px solid #fdfcfb;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #475569; /* Slate 600 */
+  border-radius: 9999px;
+  border: 3px solid #0f172a;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8; /* Slate 400 */
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #64748b; /* Slate 500 */
+}
+

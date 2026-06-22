@@ -1,0 +1,6 @@
+{
+  "name": "DWIP DIGITAL POINT",
+  "description": "ডিজিটাল ইন্ডিয়া, ডিজিটাল সেবা - DWIP DIGITAL POINT. আপনার বিশ্বস্ত ডিজিটাল সেবা কেন্দ্র।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
